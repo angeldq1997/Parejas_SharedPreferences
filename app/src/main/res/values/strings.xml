@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Board Game Manager</string>
+    <string name="main_id">ID</string>
+    <string name="main_name">Name</string>
+    <string name="main_edit">Edit</string>
+    <string name="main_add">Add</string>
+    <string name="main_remove">Remove</string>
+    <string name="main_search">Search</string>
+    <string name="main_search_bg">Search board game</string>
+
+    <string name="form_add_game">Add new board game</string>
+    <string name="form_edit_game">Edit existing board game</string>
+    <string name="form_title">Title</string>
+    <string name="form_bg_title">Board game title</string>
+    <string name="form_designer">Designer</string>
+    <string name="form_artist">Artist</string>
+    <string name="form_publisher">Publisher</string>
+    <string name="form_players">Number of players</string>
+    <string name="form_playing_time">Playing time (min)</string>
+    <string name="form_age">Age (X-Y ó +X)</string>
+    <string name="form_difficulty">Difficulty (1–10)</string>
+    <string name="form_edit">Edit</string>
+    <string name="form_add">Add</string>
+    <string name="main_prefs_no_games">The board game list is empty</string>
+    <string name="main_error_empty_field">Fill all the text boxes</string>
+    <string name="form_added_succesful">Added to database correctly</string>
+    <string name="main_total_number">"Board games: "</string>
+    <string name="main_delete_successful">The board game was deleted</string>
+</resources>
