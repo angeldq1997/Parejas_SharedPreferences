@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Board Game Manager</string>
+    <string name="main_id">ID</string>
+    <string name="main_name">Nombre</string>
+    <string name="main_edit">Editar</string>
+    <string name="main_add">Añadir</string>
+    <string name="main_remove">Eliminar</string>
+    <string name="main_search">Buscar</string>
+    <string name="main_search_bg">Buscar juego de mesa</string>
+
+    <string name="form_add_game">Añadir juego de  mesa</string>
+    <string name="form_edit_game">Editar juego de mesa existente</string>
+    <string name="form_title">Título</string>
+    <string name="form_bg_title">Título del juego de mesa</string>
+    <string name="form_designer">Diseñador</string>
+    <string name="form_artist">Artista</string>
+    <string name="form_publisher">Editorial</string>
+    <string name="form_players">Número de jugadores</string>
+    <string name="form_playing_time">Tiempo de juego (min)</string>
+    <string name="form_age">Edad (X-Y ó +X)</string>
+    <string name="form_difficulty">Dificultad (1–10)</string>
+    <string name="form_edit">Editar</string>
+    <string name="form_add">Añadir</string>
+    <string name="main_prefs_no_games">La lista de juegos de mesa está vacía</string>
+    <string name="main_error_empty_field">Rellena todos los campos de texto</string>
+    <string name="form_added_succesful">Añadido a la base de datos correctamente</string>
+    <string name="main_total_number">"Juegos de mesa: "</string>
+    <string name="main_delete_successful">El juego de mesa ha sido eliminado</string>
+    <string name="main_error_not_selected">Tienes que seleccionar un juego de mesa para editarlo</string>
+    <string name="main_error_radio_not_selected">Tienes que seleccionar ID o NOMBRE para buscar</string>
+    <string name="main_game_found">Juego de mesa encontrado :D</string>
+    <string name="main_game_not_found">Juego de mesa no encontrado :(</string>
+    <string name="main_error_empty_search">Introduce un ID o NOMBRE en el campo de texto de búsqueda</string>
+</resources>

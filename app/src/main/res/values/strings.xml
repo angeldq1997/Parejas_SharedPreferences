@@ -28,7 +28,7 @@
     <string name="main_delete_successful">The board game was deleted</string>
     <string name="main_error_not_selected">You have to select a board game to edit it</string>
     <string name="main_error_radio_not_selected">You have to select ID or NAME to search</string>
-    <string name="main_game_found">Game found :D</string>
-    <string name="main_game_not_found">Game not found :(</string>
+    <string name="main_game_found">Borad game found :D</string>
+    <string name="main_game_not_found">Board game not found :(</string>
     <string name="main_error_empty_search">Enter an ID or NAME on search text field</string>
 </resources>
